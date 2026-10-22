@@ -1,0 +1,8 @@
+argon2-cffi
+cryptography
+platformdirs
+pyperclip
+qrcode[pil]
+requests
+rich
+zxcvbn-python

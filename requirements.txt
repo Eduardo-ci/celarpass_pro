@@ -1,5 +1,5 @@
 # Interfaz Gráfica (Qt para Python)
-PySide6
+PySide6>=6.12.0
 
 # Evaluación de fortaleza de contraseñas
 zxcvbn-python
@@ -10,18 +10,23 @@ platformdirs
 # Manejo del portapapeles
 pyperclip
 
-# Criptografía para diccionarios y claves
-cryptography
+# Criptografía para diccionarios y claves (seguridad contra PYSEC-2026-3552)
+cryptography>=50.0.0
 
 # Criptografía avanzada (Bóveda PRO)
 argon2-cffi
 
-# Generación de códigos QR (TOTP PRO)
+# Generación de códigos QR (TOTP PRO - seguridad contra CVEs de versiones <13.0.0)
 qrcode
-pillow
+pillow>=13.0.0
+
+# Seguridad de red y certificados (PYSEC-2026-4320 y PYSEC-2026-4175..4177)
+certifi>=2026.10.19
+urllib3>=2.8.0
+requests>=2.32.0
 
 # CLI / UI Visuals
 rich
 
 # Core Criptográfico y Lógica de Negocio (Instalado desde tu nuevo repositorio)
-celarpass_core @ git+https://github.com/Eduardo-ci/celarpass_core.git@025db8e9f88251accfc9a09f64483c216fc1c080
+celarpass_core @ git+https://github.com/Eduardo-ci/celarpass_core.git@f4e67ed1ec549bbc67aaaa8b0918497ff812517f
